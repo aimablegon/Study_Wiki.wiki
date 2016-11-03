@@ -37,5 +37,4 @@ thead 다음 그리고 tbody태그 전에 사용한다.
 2. rowspan<br>
 = 합칠 열의 개수 `<th|td rowspan= "3">내용</th|td>`
 
-
->> `<table>의 테두리가 안보일 때는 border 값을 준다.
+> `<table>`의 테두리가 안보일 때는 border 값을 준다.
