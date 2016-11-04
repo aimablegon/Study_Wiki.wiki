@@ -49,8 +49,8 @@
 > github에서 add시키는 것과 같다.
 
 * 명령어 commit를 누르면 오른쪽에 새로운 창이 뜨면서 add시킨 파일에 관해 summary할 수 있는 부분이 나온다.
-> summary 작성 후 ctrl+s 시킨다.
->> github에서 commit시키는 것과 같다.
+> summary 작성 후 ctrl+s(저장되어 커밋된다) 시킨다.
+>> github에서 commit시키는 것과 같다.(초록색 =잘됨 / 빨강=실패)
 
 * 명령어 push를 누른다.
 > push가 성공적으로 이루어지면 페이지 하단에 어디에 저장이 되었는지 확인 된다.
