@@ -11,6 +11,9 @@
 
 * git 명령어 넣기 위해 사용하는 프로그램
 
+* git명령어 =https://blog.outsider.ne.kr/572
+
+
 #### 명령어 정리
 
 * git init
@@ -41,6 +44,9 @@
 > user name을 지울수 있다.
 >> user name 대신 user email"유저이메일"를 넣으면 유저 이메일도 지울 수 있다.
 
+* git config --global --unset user.email "유저이메일"
+> 유저이메일 지우기
+
 * clear
 > 화면상의 모든 글자를 지워준다.
 
@@ -59,7 +65,7 @@
 * 다운받은 파일을 git하고 있는 폴더에 붙여넣는다.
 
 * 아톰을 켜서 파일을 켜서 제외 시키고 싶은 파일명을 넣는다.
-> ex) __.html
+> ex) 제외시키고 싶은파일.html
 >> user라는 단어가 들어간 모든 파일을 제외 시키고 싶을 땐 *을 붙인다.
 >>> ex) user*.html
 
@@ -73,3 +79,35 @@
 * git push -u origin master 
 > 최초의 한번만 지정한다.
 >> 지정 후 아이디와 비번을 저장한다.
+
+***
+
+### git 사용하기
+* 파일 만들기→git status(현재상황 보려고)→git add(장바구니에 담는 행위)→git commt(결제하기)
+* HR = *** = 구분선
+* `[[링크]]` = 링크
+* H1 = # = 대제목
+* H2 = ## = 부제목
+* H3 = ### = 소제목
+* `*` = 내용정리
+* `` 사이에 소스넣기  = ('소스')이렇게도 사용
+* `>` 앞에 글을 인요하여 추가적인 내용 가능
+
+
+### github desktop 사용하기
+* github 설치
+<br>https://desktop.github.com
+* clone path 
+<br>다른사람들꺼 퍼온거 저장장소
+* 왼쪽 상단의 + 아이콘을 누르면
+<br>add= 서버추가 /crate=새롭게 하는거 / clone= 받아오기
+* git과 연결되면 프로젝트에 책이 생김
+<br> 갈색은 커밋 안시킨 /초록색은 커밋된
+* revert = 복구할때 쓴다. 파일이 많을때 사용
+* 왼쪽 상단에 + 아이콘을 눌러서 crate를 누르면 파일이름과 저장장소가 나옴. 
+<br>그리고 crate repository누르고 오른쪽 상단에 publish누름. 
+<br>파일이름과 파일내용 적고 내꺼 아이디 누르고 pub 누르기
+=git bash 에서 새롭게 폴더 만들고 github이랑 연동시키고 컴퓨터 연결시키고 
+* 오른쪽 상당에 Syncing 누르면 바로 github원격저장소로 이동한다.
+* martian36.tistory.com
+
