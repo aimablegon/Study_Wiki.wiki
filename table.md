@@ -47,7 +47,7 @@ thead 다음 그리고 tbody태그 전에 사용한다.
 
 * thead(테이블 안의 제목) / tbody(테이블 안의 내용) / tfoot(표의 합계)<br>
 
-> 읽히는 순서 : thead > tfoot > tbody
+> **읽히는 순서 : thead > tfoot > tbody**
 >> 웹표준의 접근성이 높이기 위해 중요한 타이틀(thead) 다음에 테이블에 대한 일관적인 것들(tfoot)을 먼저 읽어준다.
 >>> thead / tfoot 은 필수요소는 아니지만 tbody는 필수요소이다.
 
