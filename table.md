@@ -51,14 +51,15 @@ thead 다음 그리고 tbody태그 전에 사용한다.
 >> 웹표준의 접근성이 높이기 위해 중요한 타이틀(thead) 다음에 테이블에 대한 일관적인 것들(tfoot)을 먼저 읽어준다.
 >>> thead / tfoot 은 필수요소는 아니지만 tbody는 필수요소이다.
 
-### `<table>` 속성
-1. colspan<br>
+### `<table>` 속성 (셀 합치기)
+1. colspan(가로로 합치기)<br>
 = 합칠 행의 개수 `<th|td colspan = "3">내용</th|td>`
 
-2. rowspan<br>
+2. rowspan(세로로 합치기)<br>
 = 합칠 열의 개수 `<th|td rowspan= "3">내용</th|td>`
 
 > `<table>`의 테두리가 안보일 때는 border 값을 준다.
+> 티풋은 티풋끼리 함친다.(티풋과 티바디는 합쳐지지 않는다)
 
 #### 테이블 읽는 방향 설정
 
