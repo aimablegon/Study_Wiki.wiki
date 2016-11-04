@@ -25,22 +25,22 @@
 *같은 폴더 안에 있는 경우 이미지이름.jpg로 경로 주소를 쓴다.(`<img src="img1.jpg" alt="민들레 홀씨" />`)
 
 2. width, height = 이미지의 가로와 세로 크기 조정<br>
->`<img src="이미지 주소" width="" height="" >`<br>
+>`<img src="이미지 주소" width="" height="" />`<br>
 width나 heigth값 중에 하나를 선택하여 비율에 맞추어 줄여주고 늘려준다.
 
 3. alt = 이미지를 설명해 주는 대체 텍스트 추가<br>
->`<img src="이미지 주소" alt="홈으로 가기" >`<br>
+>`<img src="이미지 주소" alt="홈으로 가기" />`<br>
 간혹 이미지가 확인되지 않을 때 내용물 확인이 가능하다.<br>
 리딩기에서 사진에 대한 설명을 읽어주기 때문에 사용한다.<br>
 내용이 없어도 이미지태그에서 alt를 꼭 넣어놔야 한다.<br>
 최대 255자까지만 사용 가능 (255자를 넘기면 잘 안 읽힌다.)
 
 4. title = 이미지 위에 마우스 포인터를 가져갔을때, 마우스 포인터 자리에 작은 설명 상자 표시하는 툴팁 표시<br>
->`<img src="이미지 주소" alt="홈으로 가기" title="메인으로 갈 수있는 홈">`
+>`<img src="이미지 주소" alt="홈으로 가기" title="메인으로 갈 수있는 홈" />`
 
 5. usemap = 이미지 맵 지정<br>
 >하나의 이미지에 여러개의 링크를 만들어 놓는 것
->`<img src="경로" alt="" usemap="#favorites">`<br>
+>`<img src="경로" alt="" usemap="#favorites" />`<br>
 `<map name="favorites">`<br>
     `<area shape="rect" coords="0,0,128,116" href="http://www.facebook.com/">`<br>
     `<area shape="rect" coords="129,0,250,116" href="http://www.facebook.com/">`<br>
@@ -57,8 +57,8 @@ coords는 영역을 의미한다(0.0~128.116= x:0,y:0부터 x:128,y:116까지)
 ### 이미지에 캡션 붙이기
 1. `<figure>`태그 = 캡션 대상 지정하기<br>
 >`<figure>`<br>
-`<img src="경로1" alt="" width="300" height="168" >`<br>
-`<img src="경로1" alt="" width="300" height="168" >`<br>
+`<img src="경로1" alt="" width="300" height="168" />`<br>
+`<img src="경로1" alt="" width="300" height="168" />`<br>
 `</figure>`<br>
 >>미디어파일(이미지, 오디오, 비디오)와 텍스트 단락, 여러개의 미디어를 하나로 묶을 때 사용<br>
 img는 인라인 태그여서 한줄로 연결되지만, figure태그는 블락태그여서 한줄에 한요소만 표현된다.
@@ -66,7 +66,7 @@ img는 인라인 태그여서 한줄로 연결되지만, figure태그는 블락�
 
 2. `<figcation>`태그 = 캡션 설명 붙이기<br>
 >`<figure>`<br>
-`<img src="경로1" alt="" width="300" height="168" >`<br>
-`<img src="경로2" alt="" width="300" height="168" >`<br>
+`<img src="경로1" alt="" width="300" height="168" />`<br>
+`<img src="경로2" alt="" width="300" height="168" />`<br>
 `<figcation> 경로 1과 경로2를 설명하는 내용</figcation>`
 `</figure>`<br>
