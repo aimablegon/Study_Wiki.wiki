@@ -34,3 +34,9 @@ href 에 값을 넣으면 링크가 걸려 있다. 파란색으로 표현된다.
    ` <img src="../images/img1.jpg" alt="" /> `<br>
     ` </a> `<br>
 * 이미지 태그 안에 target="_blank" / title 도 같이 넣어도 된다.
+
+***
+
+1. a태그로 메일 보내기 
+<br>`<a href ="mailto:메일주소?subject=제목"></a>`
+<br> ex) `<a href ="mailto:aimablegon@gmail.com?subject=안녕하세요?">메일보내기</a>`
