@@ -32,3 +32,5 @@ background_color, type_name <br>
 trName, bBusy, szName
 > 접두어를 사용하는 표기법
 >> (ex)- b=불리언(boolean) /ch=문자(char) / f=float / sz	NULL로 끝나는 문자열 ( string + zero )
+
+***
