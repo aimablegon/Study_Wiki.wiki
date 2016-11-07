@@ -26,4 +26,9 @@ BackgroundColor, TypeName, PowerPoint
 background_color, type_name <br>
 스네이크 케이스, 뱀 표기법
 > 단어를 밑줄문자로 구분하는 표기법
->> Perl /PHP 변수명, 함수명, 메소드명 / Python 변수명, 함수명, 메소드명 / Ruby / Rust 함수명
+>> Perl /PHP 변수명, 함수명, 메소드명 / Python 변수명, 함수명, 메소드명 / Ruby / Rust 함수명 등에서 사용한다.
+
+4. 헝가리언 표기법<br>
+trName, bBusy, szName
+> 접두어를 사용하는 표기법
+>> (ex)- b=불리언(boolean) /ch=문자(char) / f=float / sz	NULL로 끝나는 문자열 ( string + zero )
