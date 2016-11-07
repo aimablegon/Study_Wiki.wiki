@@ -36,7 +36,7 @@
 1. `<fieldset 속성="속성값"> </fieldset>`
 2. 폼의 요소들을 쉽게 그룹으로 묶어주는 태그
 3. 하나의 폼 안에서 여러개의 구역을 나누어 표시 할 때 사용
-4. 속성 =
+4. 속성 =<br>
 ① disabled = fieldset의 자식요소들을 사용할 수 없게 만든다. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;화면에는 표시 되지만 사용자가 내용을 입력하거나 항목을 선택 할 수 없다.<br>
 ② form = 현재 fieldset이 속해 있는 form의 이름을 표시 할 수 있다.<br>
@@ -44,7 +44,7 @@
 
 > input사용시 필수로 들어간다.
 
-#### `<legend>`필드셋의 제목</legend>`
+#### `<legend>필드셋의 제목</legend>`
 1. fieldset으로 나누어진 구역에 제목을 붙이고 싶을 때 사용
 2. fieldset바로 다음에 사용 
 3. input사용시 무조건 사용해라(접근성을 위해서)
@@ -58,12 +58,13 @@
 4. 접근성을 위해 사용하자. 
 5. 캡션 부분과 사용자가 입력하는 부분을 정확하게 연결시켜준다.
 6. 라디오 버튼, 체크박스에서 텍스트 부분을 클릭해도 라디오 버튼, 체크박스가 선택되는 편리함이 있다.
-7. 사용 방법 =
+7. 사용 방법 =<br>
 ① label태그 안에 요소를 넣는다.<br>
-`<label>아이디<input type="text" id="id" /> </label>` - 한묶음으로 인식
+`<label>아이디<input type="text" id="id" /> </label>` - 한묶음으로 인식<br>
 ② label요소와 폼 요소를 따로 쓰고 for속성값과 id속성값을 이용해 연결한다.<br>
 `<label for="user_id>아이디</label>`<br>
-`<input type="text" id="user_id />`
+`<input type="text" id="user_id />`<br>
+
 > 두번째 방법은 소스가 떨어져 있어도 쉽게 연결할 수 있다는 장점이 있다.
 
 
