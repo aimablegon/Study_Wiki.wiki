@@ -20,12 +20,15 @@
 
 * 모든 스타일 정보는 `<head>`와 `</head>사이에 정의
 
-* 내부 스타일시트는 head안에 `<style>`과 `</style>` 사이에 적용
+* 내부 스타일시트(internal style sheet)는 head안에 `<style>`과 `</style>` 사이에 적용
 
-* 외부 스타일시트는 head안에 파일 경로로 지정한다.
+* 외부 스타일시트(external style sheet)는 head안에 파일 경로로 지정한다.
 > `<link href ="외부스타일시트 파일경로" rel="stylesheet" type="text/css" ><link>`
 >> 외부 스타일시트 파일 안에서는 style태그 없이 바로 입력한다.
  
+* 인라인스타일(inline style)은 HTML태그 내에 지정한다.
+> `<p style="color:#FFF;"></p>`
+
 
 ### CSS의 기본 형식
 * 내부스타일 시트
@@ -60,7 +63,7 @@
 >> 자세한 정보는 http://www.w3.org/Style/CSS/current-work
 
 3. 브라우저를 식별하기 위해 접두사를 붙인다.
-> ● 접두사 =
+> ● 접두사 = 벤더 프리픽스(vendor prefix)
 <br> ① `-webkit-` = 사파리 크롬 등에서 사용
 <br> ② `-moz-` = 모질라, 파이어폭스 등에서 사용
 <br> ③ `-o-` = 오페라에서 사용
