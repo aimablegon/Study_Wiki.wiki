@@ -53,6 +53,17 @@
 </head>
 ````
 
+* 인라인스타일
+````
+<head>
+   <meta charset="utf-8">
+   <title>제목</title>
+</head>
+<body>
+   <p style="color:#FFF;></p>
+</body>
+````
+
 ***
 
 ### CSS3란?
