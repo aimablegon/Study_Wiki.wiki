@@ -14,6 +14,8 @@
 
 3. 상속된다.
 
+***
+
 ### 2. @font-face (웹폰트)
 =  웹문서를 작성할 때 웹문서 안에 글꼴 정보도 함께 저장해서 사용자가 웹문서에 접속하면 글꼴을 사용자 시스템으로 다운로드하게 하는 방식
 <br>
@@ -49,7 +51,8 @@
 ````
 @font-face{
    font-family:'trana';
-   src:url('trana.eot'), url('trana.woff) format('woff'), url('trana.ttf') format('truetype');
+   src:url('trana.eot'), url('trana.woff) format('woff'), 
+   url('trana.ttf') format('truetype');
 }
 ````
 ● 구굴 웹폰트 
@@ -57,6 +60,8 @@
 <br> (대체적으로 영문으로 되어있고, 유로폰트도 있다)
 > 사용할 폰트를 검색 후 링크를 복사해 와서 스타일에 넣는다. (● @import를 쓰고 주소(url)를 쓴다.)
 <br> 또는 파이어 폭스에서 웹페이지를 화면에 보이고 나서 shift+F5를 눌러서 스타일 편집기를 누른 후 .css파일을 선택후 font-face내용을 복사해서 붙인다.
+
+***
 
 ### 3. font-size
 = 글자의 크기 조절
@@ -80,24 +85,48 @@
 <br>&nbsp;&nbsp;&nbsp; 브라우저마다 폰트 사이즈가 다르기 때문에 px보다 em을 사용하는 것이 더 좋다.(em 단위 잘 사용해보장!!)
 <br>&nbsp;&nbsp;&nbsp; 반응형, 모바일 사이트에서 많이 보게 된다.
 <br>&nbsp;&nbsp;&nbsp; 부모의 아들의 아들의 아들에게 다단계처럼 퍼센트를 줄수 있다.
-<br>&nbsp;&nbsp;&nbsp;````
-  <!doctype html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Document</title>
-    <style type="text/css">
-        body{font-size:3em;}
-        span{font-size:0.75em;}    
-        span>span>span{font-size:3rem;}
-    </style> 
-</head>
-<body>
-      <span>hello world
-          <span>hello world
-               <span>hello world</span>
-          </span>
-      </span>
-</body>
-</html>
-````
+<br>④ rem =  `{font-size:1em;}`
+<br>&nbsp;&nbsp;&nbsp;변경된 em사이즈를 기본 폰트 사이즈로 돌릴 때 사용한다.
+<br>⑤ vw = 화면 가로의 길이의 1%가 기본값이다.(화면사이즈의 가로값이 기준이 된다.)
+<br>&nbsp;&nbsp;&nbsp;화면의 가로의 값이 1600px 이라면 1vw는 16px이다.
+<br>&nbsp;&nbsp;&nbsp;반응형으로 만들때 사용하지만 잘못썻다가 낭패를 볼수 있다. (화면의 크기에 1%이기 때문에)
+<br>⑥ vh = 화면 세로의 이의 1%가 기본 값이다.(화면사이즈의 세로값이 기준이 된다.)
+<br>&nbsp;&nbsp;&nbsp;화면의 세로의 값이 600px 이라면 1vh는 9px이다.
+<br>⑦ vmin = 창을 줄이거나 늘릴떄 가로나 세로의 길이중 짧은 쪽에 맞추어 맞춘다.
+<br>⑧ vmax = 창을 줄이거나 늘릴떄 가로나 세로의 길이중 넓은 쪽에 맞추어 맞춘다.
+
+***
+
+### 4. font-style
+= 글자를 이탤릭체로 표시할지 말지 결정한다.
+<br> `{font-style:속성값};
+
+1. 속성값
+<br>① normal = 일반적인 형태
+<br>② italic = 이탤릭체로 표시 (이미 디자인되있음 - 웹에서 주로 사용)
+<br>③ oblique = 이탤릭체로 표시 (원래 글꼴을 기울이게함)
+
+2. i로 표시하면, 변경할때 i를 다 찾아서 바꿔줘야 한다.
+
+### 5. font-variant
+= 작은 대문자로 표시할때 사용
+<br> `{font-variant:속성값;}`
+
+1. 속성값
+<br>① normal = 일반적인 형태
+<br>② small-caps = 작은 대문자로 표시
+
+### 6. font-weight
+= 글자의 굵기 지정
+<br>`{font-weight:속성값;}`
+
+1. 속성값
+<br>① normal :일반적인 형태
+<br>② bold :진하게 표시
+<br>③ lighter : 원래 굵기보다 연하게 표시
+<br>④ bolder : 원래 굵기보다 진하게 표시
+<br>⑤ 100~900 사이 : 400이 보통, 700은 진하게.라는 기준으로 숫자를 지정 (100단위)
+
+***
+글꼴 속성을 한꺼번에 묶어서 표현하기
+`{font:font-style font-variant font-weight font-size/line-height font-family}`
