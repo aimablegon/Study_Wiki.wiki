@@ -128,5 +128,5 @@
 <br>⑤ 100~900 사이 : 400이 보통, 700은 진하게.라는 기준으로 숫자를 지정 (100단위)
 
 ***
-글꼴 속성을 한꺼번에 묶어서 표현하기
+글꼴 속성을 한꺼번에 묶어서 표현하기<br>
 `{font:font-style font-variant font-weight font-size/line-height font-family}`
