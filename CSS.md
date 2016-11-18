@@ -7,7 +7,7 @@
 ### [[7. Font]]
 ### [[8. Text]]
 ### [[9. Text-spacing]]
-### [[10. Table-layout]]
+### [[Table-layout]]
 ### [[11. Color]]
 ### [[12. Background]]
 ### [[13. Box]]
