@@ -54,3 +54,15 @@
 
 * 명령어 push를 누른다.
 > push가 성공적으로 이루어지면 페이지 하단에 어디에 저장이 되었는지 확인 된다.
+
+***
+
+필수 패키지
+1. emmet
+2. remote-FTP
+3. atom-beautify
+4. minimap
+5. color-picker
+6. highlight-selecterd
+7. linter(?)
+8. tortoise-svn
