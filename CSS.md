@@ -10,7 +10,7 @@
 ### [[10. Table-layout]]
 ### [[11. Color]]
 ### [[12. Background]]
-### [[12-a. Gradient]]
+### [[13. Gradient]]
 ### [[14. Box]]
 ### [[15. Display]]
 ### [[16. Float]]
