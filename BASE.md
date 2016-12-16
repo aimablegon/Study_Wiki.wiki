@@ -1,5 +1,10 @@
 1. [[기저(Basis)]]
 2. [[분석(Analysis)]]
-3. [[전략적 방향수립]]
+3. [[전략적 방향수립(Strategic Direction)]]
 4. [[운영(Governance)]]
-
+5. [[사업 모델(Busubess Model)]]
+6. [[서비스/컨텐츠 모델(Service/Contents Model)]]
+7. [[기술(Technology)]]
+8. [[접점(Interface)]]
+9. [[소통 방법롬(Communication Methodology)]]
+10. [[혁신(Innovation)]]
