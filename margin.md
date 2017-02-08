@@ -1,18 +1,22 @@
-* margin은 테두리 밖의 여백을 말한다.
+###  margin은 테두리 밖의 여백을 말한다.
 > 위치를 잡는 목적이 아니다. 
 
-#####margin의 종류
+***
+
+### margin의 종류
 1.margin-top = 윗쪽 테두리 밖의 여백
-
+<br>
 2.margin-right = 오른쪽 테두리 밖의 여백
-
+<br>
 3.margin-bottom = 아랫쪽 테두리 밖의 여백
-
+<br>
 4.margin-left = 왼쪽 테두리 밖의 여백
+<br>
+5.margin = `{margin : top right bottom left}`
 
 
-* `{width: 속성값;}` 으로 적는다.
-> ① 크기 : px(픽셀)이나 cm(센티미터)같은 단위와 함께 수치 지정
+* `{margin: 속성값;}` 으로 적는다.
+<br> ① 크기 : px(픽셀)이나 cm(센티미터)같은 단위와 함께 수치 지정
 <br> ② 백분율(%) : 부모요소를 기중으로 너비의 값을 %로 지정
 <br> ③ auto : 너비와 높이 값에 따라 자동으로 결정된다.
 
