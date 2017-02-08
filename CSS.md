@@ -8,7 +8,7 @@
 ### [[8. Text]]
 ### [[9. Text-spacing]]
 ### [[10. Table-layout]]
-### [[11. Color]]
+### [[10. Color]]
 ### [[12. Background]]
 ### [[13. Gradient]]
 ### [[14. Box]]
