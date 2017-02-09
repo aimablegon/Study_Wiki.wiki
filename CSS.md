@@ -17,7 +17,7 @@
 ### [[17. Float]]
 ### [[18. Overflow]]
 ### [[19. Column]]
-### [[20. Table-layout]]
+### [[20. Table]]
 ### [[21. Transform]]
 ### [[22. Transition]]
 ### [[23. Animation]]
