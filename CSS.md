@@ -14,6 +14,7 @@
 ### [[14. Display]]
 ### [[15. Position]]
 ### [[16. Float]]
+### [[17. Float]]
 ### [[17. Column]]
 ### [[18. Table-layout]]
 ### [[19. Transform]]
