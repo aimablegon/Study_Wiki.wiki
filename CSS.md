@@ -13,7 +13,7 @@
 ### [[13. Box]]
 ### [[14. Display]]
 ### [[15. Position]]
-### [[16. Float]]
+### [[16. Visibility]]
 ### [[17. Float]]
 ### [[17. Column]]
 ### [[18. Table-layout]]
