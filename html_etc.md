@@ -1,8 +1,7 @@
 1. entity
-<br> www.entitycode.com
-<br> 특수문자 사용 잘 안하려고 사용하는 것들이다.
- 
-> ● entity name의 종류 
+<br>www.entitycode.com
+<br>특수문자 사용 잘 안하려고 사용하는 것들이다.
+ > ● entity name의 종류 
 <br>1. `&lt;` =<
 <br>2. `&gt;` = >
 <br>3. `&amp;` = &
