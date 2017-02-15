@@ -15,7 +15,7 @@ http://caniuse.com/#search=indexDB
 
 
 
-2. IE 핵(Hack)
+2. [[IE 핵(Hack)]]
 <br> css만 제어한다.
 <br> 속성 명 앞에 '*'를 넣을 경우, 이 속성은 IE7 이하(IE6,7) 브라우저들에서만 인식
 <br> '_'를 넣을 경우는 IE6 이하의 브라우저에서 인식
