@@ -1,4 +1,4 @@
-### [[Cross Brawsing]]
+### [[Cross Browsing]]
 ### [[GIT]]
 ### [[ATOM]]
 ### [[LESS]]
