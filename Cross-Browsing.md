@@ -10,6 +10,8 @@ http://caniuse.com/#search=indexDB
 <br>html에서 사용
 <br>조건에 따라 링크나 css를 사용 할수 있다.
 <br>잘 안되는 것들도 많다.
+<br>condition에 사용되는 기호는 다음과 같습니다.
+!(아니다), lt(작다), lte(작거나 같다), gt(크다), gte(크거나 같다), ()(우선처리), &(그리고), |(또는)
 
 
 
