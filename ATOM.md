@@ -61,7 +61,27 @@
 2. remote ftp를 설치
 3. 설치후 메뉴바에 packages -> remote ftp -> toggle로 들어간다.
 4. Edit configuration클릭하여 접속할 ftp 정보 입력
-5. host(호스트주소입력) / user(유저이름) / pass(비밀번호입력) / remote(경로입력) 정도만 수정한다.
+5. 아래 정보 입력
+ ````
+{
+    "protocol": "ftp",
+    "host": "호스트주소",
+    "port": 21,
+    "user": "유저이름",
+    "pass": "유저패스워드",
+    "promptForPass": false,
+    "remote": "파일경로",
+    "secure": false,
+    "secureOptions": null,
+    "connTimeout": 10000,
+    "pasvTimeout": 10000,
+    "keepalive": 10000,
+    "watch": []
+}
+````
+
+6. connect를 눌러 연결
+
 ***
 
 필수 패키지
