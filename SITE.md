@@ -2,7 +2,7 @@
 <br>http://sergeswin.com/category
 <br>http://webberstudy.com/
 <br> **https://www.codecademy.com/**   
-<br>
+<br>http://thecodeplayer.com/
 <br>
 
 2. 디자인관련
