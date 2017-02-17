@@ -55,6 +55,13 @@
 * 명령어 push를 누른다.
 > push가 성공적으로 이루어지면 페이지 하단에 어디에 저장이 되었는지 확인 된다.
 
+
+### remote ftp
+1. install packages에 들어간다.
+2. remote ftp를 설치
+3. 설치후 메뉴바에 packages -> remote ftp -> toggle로 들어간다.
+4. Edit configuration클릭하여 접속할 ftp 정보 입력
+5. host(호스트주소입력) / user(유저이름) / pass(비밀번호입력) / remote(경로입력) 정도만 수정한다.
 ***
 
 필수 패키지
