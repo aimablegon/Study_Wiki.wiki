@@ -2,7 +2,7 @@
 <br>http://sergeswin.com/category
 <br>http://webberstudy.com/
 <br> **https://www.codecademy.com/**   
-<br>http://thecodeplayer.com/
+http://thecodeplayer.com/
 <br>https://www.codewars.com/
 
 2. 디자인관련
@@ -31,6 +31,14 @@
 <br>https://freerangestock.com/
 <br>https://picjumbo.com/
 <br>https://www.pexels.com/
+<br>
+
+
+5. 아이콘관련
+<br>https://www.iconfinder.com/
+<br>http://www.flaticon.com/
+<br>
+<br>
 <br>
 
 
