@@ -9,4 +9,5 @@
 
 3. document.getElementByTagName("")
 <br> 지정한 태그명을 가진 요소를 모두 반환한다.
-<br>
+
+4. 
