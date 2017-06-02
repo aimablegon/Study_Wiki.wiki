@@ -7,3 +7,7 @@
 3. http://webclub.tistory.com/category/StyleSheet/SASS/SCSS
 
 4. https://velopert.com/1712
+
+5. 주석
+<br> // 한줄주석 - css에는 적용 안됨
+<br> /* */ 다줄주석 - css에 적용되어 나타난다.
