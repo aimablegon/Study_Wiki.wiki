@@ -4,7 +4,7 @@
 ## [[HTML]]
 ## [[CSS]]
 ## [[JAVASCRIPT]]
-## [[ANGULAR2]]
+## [[ANGULAR 2]]
 ## [[ETC_1]]
 
 
