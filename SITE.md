@@ -121,7 +121,7 @@
 
 11. Beyond compare
 <br>https://library1008.tistory.com/41 
-<br>rm -f /Users/gon/Library/Application\ Support/Beyond\ Compare/registry.dat
+<br>`rm -f /Users/gon/Library/Application\ Support/Beyond\ Compare/registry.dat`
 <br>https://blog.kjslab.com/90
 <br>
 <br>
