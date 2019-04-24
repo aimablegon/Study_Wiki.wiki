@@ -11,7 +11,10 @@
 <br>https://opentutorials.org/module/13   `html 태그`
 <br>https://opentutorials.org/module/552  `html 5태그`
 <br>http://frontend.diffthink.kr/2016/05/click-touch.html
-
+<br>https://www.w3schools.com/
+<br>https://stackoverflow.com/
+<br>
+<br>
 
 2. 디자인, css
 <br>https://kr.pinterest.com/
@@ -62,6 +65,7 @@
 <br>http://screensiz.es/phone
 <br>https://material.io/tools/devices/
 <br>http://www.webapps-online.com/online-tools/user-agent-strings/dv/operatingsystem51849/ios `기기별 사양`
+<br>chrome://inspect/#devices `크롬 디바이스툴`
 <br>
 <br>
 
