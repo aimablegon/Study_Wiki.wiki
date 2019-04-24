@@ -63,6 +63,7 @@
 <br>https://material.io/tools/devices/
 <br>http://www.webapps-online.com/online-tools/user-agent-strings/dv/operatingsystem51849/ios `기기별 사양`
 <br>
+<br>
 
 
 7. 애니메이션
@@ -96,7 +97,6 @@
 <br>http://anitoy.pe.kr/tag/open-graph-api/ `오픈그래프`
 <br>
 <br>
-<br>
 
 
 9. angular
@@ -109,12 +109,14 @@
 <br>https://github.com/tiberiuzuld/angular-gridster2
 <br>http://jasonwatmore.com/post/2017/04/19/angular-2-4-router-animation-tutorial-example `애니메이션`
 <br>
+<br>
 
 
 10. react
 <br>https://www.youtube.com/playlist?list=PL9FpF_z-xR_E4rxYMMZx5cOpwaiwCzWUH
 <br>https://strml.github.io/react-grid-layout/examples/0-showcase.html
-<br>
+<br>https://blog.gaerae.com/2016/04/hello-react.html
+<br>https://velopert.com/
 <br>
 <br>
 
