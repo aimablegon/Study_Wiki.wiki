@@ -13,7 +13,7 @@ http://thecodeplayer.com/
 <br>http://frontend.diffthink.kr/2016/05/click-touch.html
 <br>https://www.w3schools.com/
 <br>https://stackoverflow.com/
-<br>
+<br>https://blog.inidog.com/p/201811062182 `브라우저 전체화면 체크`
 <br>
 
 2. 디자인, css
