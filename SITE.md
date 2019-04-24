@@ -2,7 +2,7 @@
 <br>http://sergeswin.com/category
 <br>http://webberstudy.com/
 <br> **https://www.codecademy.com/**   
-<br>http://thecodeplayer.com/
+http://thecodeplayer.com/
 <br>https://www.codewars.com/
 <br>https://live.amcharts.com/ `차트`
 <br>https://wpguide.usefulparadigm.com/posts/76 `워드프레스`
@@ -133,18 +133,7 @@
 <br>
 
 
-12. Webstorm 18. 01. 06
-<br>https://jetbrains.license-server.tk/v1
-<br>https://jetbrains.license-server.tk
-<br>https://license-server-01.tk
-<br>http://52.24.152.36:8000/
-<br>http://176.32.32.138
-<br>https://s.tuzhihao.com:666 
-<br>
-<br>
-
-
-13. ioinc
+12. ioinc
 <br>https://github.com/mnill/cordova-custom-keyboard/blob/master/src/ios/CDVCustomKeyboard.m
 <br>https://cafe.naver.com/ionic2.cafe
 <br>https://happygrammer.tistory.com/47
@@ -157,7 +146,7 @@
 <br>https://ionicframework.com/docs
 
 
-14. 개발
+13. 개발
 <br>https://libraries.io/
 <br>https://jquery.com/ `제이쿼리`
 <br>
