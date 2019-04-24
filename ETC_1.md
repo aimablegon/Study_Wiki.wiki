@@ -1,7 +1,6 @@
 ### [[Cross Browsing]]
 ### [[GIT]]
-### [[ATOM]]
-### [[WEB STORM]]
+### [[EDIT]]
 ### [[LESS]]
 ### [[SASS]]
 ### [[BOOTSTRAP]]
