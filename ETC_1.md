@@ -4,6 +4,5 @@
 ### [[LESS]]
 ### [[SASS]]
 ### [[BOOTSTRAP]]
-### [[SITE]]
 ### [[APP]]
 ### [[ETC_2]]
