@@ -2,5 +2,5 @@
 2. [[Babel]]
 3. [[React 문법]]
 4. [[JSX 문법]]
-5. [[style]]
+5. [[React style 문법]]
 6. [[]]
