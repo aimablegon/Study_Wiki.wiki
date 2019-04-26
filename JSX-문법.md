@@ -16,4 +16,18 @@
                       |</div>                  |</Fragment> 
 ````
 
-3. 자바스크립트 값 사용
+3. JSX 내부에서 자바스크립트 값을 사용
+````
+render() {
+    const name = 'react';
+    return (
+      <div>
+        hello {name}!
+      </div>
+    );
+  }
+````
+
+4. 조건부 렌더링
+1) 삼항연산자 사용
+
