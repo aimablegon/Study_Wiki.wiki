@@ -4,7 +4,8 @@
 
 2. 2개이상의 엘리먼트는 무조건 하나의 엘리먼트로 감싸져야 한다.
 ````  
-사용불가                |사용가능(but 불필요한 div)   |사용가능(불필요한 div없음) / import {Fragment} from 'react' 
+사용불가                |사용가능(but 불필요한 div)   |Fragment로 사용가능(불필요한 div없음) 
+                      |                        |import {Fragment} from 'react' 선언해야함 
                       |<div>                   |<Fragment>
 <div>                 |  <div>                 |  <div>  
   Hello               |    Hello               |    Hello
