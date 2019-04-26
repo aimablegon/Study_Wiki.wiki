@@ -1,3 +1,5 @@
+https://developer.mozilla.org/ko/docs/Web/JavaScript
+
 ### 1. [[기본]]
 ### 2. [[javascript 문법]]
 ### 3. [[변수]]
