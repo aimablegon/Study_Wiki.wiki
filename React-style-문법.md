@@ -17,6 +17,7 @@ return <div style={style}>안녕하세요!</div>;
 ````      
 2. className을 html의 class대신 사용
 > css 파일 import 시켜서 사용
+> `npm i classnames` install 시키고 사용
 ```` 
 import './App.css'
 
