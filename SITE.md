@@ -123,6 +123,10 @@ http://thecodeplayer.com/
 <br>https://velopert.com/
 <br>https://react-anyone.vlpt.us/03.html
 <br>http://webframeworks.kr/getstarted/reactjs/
+<br>https://react-bootstrap.github.io/components/alerts
+<br>https://blueprintjs.com/docs/#core/components/callout
+<br>https://react.semantic-ui.com/
+<br>https://onsen.io/
 <br>
 <br>
 
