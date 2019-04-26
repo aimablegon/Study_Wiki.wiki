@@ -55,4 +55,24 @@ return (
    </div>
 );
 ````
-3. 
+3. **IIFE를 사용**
+> 즉시 실행 함수 표현법
+<br> 복잡한 조건을 작성해야 할때 사용
+<br> 왠만한것은 JSX 밖에서(1번, 2번과 같이) 작성하는 것이 좋으나, 꼭 JSX 내부에서 작성해야 할경우 사용
+<br> [[화살표 함수]]
+````
+render() {
+    const value = 1;
+    return (
+      <div>
+        {
+          (function() {
+            if (value === 1) return (<div>하나</div>);
+            if (value === 2) return (<div>둘</div>);
+            if (value === 3) return (<div>셋</div>);
+          })()
+        }
+      </div>
+    );
+  }
+````
