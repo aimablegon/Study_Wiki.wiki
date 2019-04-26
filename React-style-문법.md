@@ -1,5 +1,5 @@
 1. 객체형식으로 스타일 넣어준다
-> 카멜[[표기법]]      
+> 카멜[[표기법]]    
 ```` 
 //기존 html 상에서의 inline-style
 <div style="background: #F00"></div>     
