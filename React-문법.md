@@ -22,10 +22,12 @@ export defualt App;
 <br>    (1) class를 통해서 만든다.
 <br>    (2) 함수를 이용해서 만든다.
 
-3. render() 함수
-<br>    
+3. render() 함수    
 
-4. jsx 문법형태로 하는것
+4. 한줄 표현 가능
+> `return <div><h1>react</h1></div>`
+
+5. jsx 문법형태로 하는것
 
 
 
