@@ -25,6 +25,8 @@ export defualt App;
 3. render() 함수
 <br>    
 
+4. jsx 문법형태로 하는것
+
 
 
   
