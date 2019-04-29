@@ -5,7 +5,6 @@
 4. XML 같은 문법을 native JavaScript로 변경한다.
 5. 같은 js파일에서 여러개의 class를 사용가능
 
-
 ### 1. 태그는 꼭 닫혀있어야 한다.
 > input, br 태그와 같이 html상에서 닫지 않았던 태그들도 `<br></br>`이렇게 닫아 줘야 한다.
 <br/> 셀프 클로징 태그 <input type="text" `/>`로 사용 가능
