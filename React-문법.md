@@ -27,7 +27,16 @@ export defualt App;
 4. 한줄 표현 가능
 > `return <div><h1>react</h1></div>`
 
-5. jsx 문법형태로 하는것
+5. JSX 문법형태로 하는것
+> JSX를 사용하는 것은 필수 사항은 아니다.
+````
+// JSX 사용
+const heading = <h1 className="site-heading">Hello, React</h1> 
+
+// JSX 사용안함
+const heading = React.createElement('h1', { className: 'site-heading' }, 'Hello, React!')
+````
+
 
 
 
