@@ -127,7 +127,7 @@ http://thecodeplayer.com/
 <br>https://blueprintjs.com/docs/#core/components/callout
 <br>https://react.semantic-ui.com/
 <br>https://onsen.io/
-<br>
+<br>https://www.taniarascia.com/getting-started-with-react/
 <br>
 
 
