@@ -22,4 +22,6 @@
 > controller / directive / template 등과 같이 코드를 분리시키지 않고 component 하나만 사용한다.
 3. 뛰어난 메모리 관리, garbage collection, 성능 관리
 >garbage collection = 사용자가 신경 쓸 필요없이 자동으로 파일이 삭제되고 남은 찌꺼기를 정리해서 SSD의 빠른 속도를 유지한다.
+4. 서버 & 클라이언트 [[랜더링]] 지원
 ### 단점
+1. 
