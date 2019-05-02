@@ -95,5 +95,3 @@ render() {
 > onclick -> onClick
 
 ### 6. 같은 js파일에서 여러개의 class를 사용가능
-
-### 7. 
