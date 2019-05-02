@@ -31,6 +31,7 @@ class App extends Component {
 4. type 검증
 <br>(1) 필수는 아니다.
 <br>(2) 컴포넌트을 잘 사용하기 위해, 유지보수를 위해 사용필요
+<br>(3) prop-types 라는 라이브러리를 따로 추가
 
 5. [[함수형 컴포넌트]]
 
